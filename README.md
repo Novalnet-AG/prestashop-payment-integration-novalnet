@@ -2,7 +2,7 @@
 Novalnet payment module for <a href="https://www.novalnet.com/modul/prestashop-payment-module">PrestaShop</a> simplifies your daily work by automating the entire payment process, from checkout till collection. This module is designed to help you increase your sales by offering various payment methods on a one-page checkout. The module which is perfectly adjusted to the PrestaShop with top-quality range of services of the payment provider.
 
 ## Integration requirements for PrestaShop
-The module is available for the PrestaShop versions 1.7.8.0 to 9.1.1-4.0 in the following languages: <b>EN & DE</b>
+The module is available for the PrestaShop versions 1.7.8.0 to 9.1.4-5.0 in the following languages: <b>EN & DE</b>
 
 Through the individuality and flexibility, you can choose which payment methods and services you need. Get now a seamless integration with the various types of payments and payment-related services integrated in the one unique platform.
 
@@ -58,7 +58,7 @@ Through the individuality and flexibility, you can choose which payment methods 
 - TWINT
 
 ## More information
-Find more about PrestaShop module on: https://www.novalnet.de/site_pdf/IG-Prestashop_1.7.8.0-9.1.1-4.0_novalnet_13.2.0.pdf<br>
+Find more about PrestaShop module on: https://www.novalnet.de/site_pdf/IG-Prestashop_1.7.8.0-9.1.4-5.0_novalnet_13.2.0.pdf<br>
 To test our demo shop, please visit: https://prestashop.novaldemo.com
 
 ## Installation
