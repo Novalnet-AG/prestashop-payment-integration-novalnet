@@ -1,5 +1,8 @@
 *** Changelog ***
 
+= 13.2.1   - 2026.11.26
+* Fix - Compatibility for Prestashop version 9.2.0-6.0
+
 = 13.2.0   - 2026.05.14
 * New - EPC/SPC QR code implemented for Prepayment, Invoice, Invoice with payment guarantee and Instalment by Invoice payments
 * Fix - Compatibility for Prestashop version 9.0.0
